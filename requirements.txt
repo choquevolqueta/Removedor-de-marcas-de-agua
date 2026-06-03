@@ -1,0 +1,8 @@
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+tkinterdnd2>=0.4.0
+torch>=2.0
+simple-lama-inpainting>=0.1.2
+rembg>=2.0.50
+ultralytics>=8.0.0

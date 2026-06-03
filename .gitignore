@@ -1,0 +1,36 @@
+# API keys & local config
+config.json
+
+# Python venv
+.venv/
+__pycache__/
+*.pyc
+
+# Outputs / test artifacts
+*_clean.png
+*_clean.jpg
+*_clean.jpeg
+*_clean.webp
+*_debug.png
+debug_*.png
+test_*.png
+
+# Model weights (se descargan automáticamente en el primer uso)
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# rembg / u2net cache
+.u2net/
+
+# Output suffixes adicionales
+*_nobg.*
+*_inpainted.*
+
+# Claude Code (datos de sesión locales)
+.claude/
+
+# IDE
+.vscode/
+.idea/
