@@ -2,7 +2,8 @@
 
 Herramienta local para eliminar marcas de agua, objetos y fondos de imágenes — sin APIs en la nube. Todo corre en tu máquina.
 
-![GUI preview](https://via.placeholder.com/800x400?text=Removedor+de+IA+GUI)
+<img width="1074" height="637" alt="image" src="https://github.com/user-attachments/assets/2d8a78d5-ed03-447d-b26d-bb59e0c1d850" />
+
 
 ## Características
 
